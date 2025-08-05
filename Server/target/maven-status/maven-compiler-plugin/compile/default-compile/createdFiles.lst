@@ -1,0 +1,13 @@
+com\mycompany\server\resources\JavaEE8Resource.class
+entiteti\Ocena.class
+entiteti\OmiljeniaudioPK.class
+entiteti\Audio.class
+com\mycompany\server\JAXRSConfiguration.class
+entiteti\Korisnik.class
+entiteti\Slusanje.class
+entiteti\Paket.class
+entiteti\Pretplata.class
+entiteti\Omiljeniaudio.class
+entiteti\Kategorija.class
+entiteti\Mesto.class
+server\Server.class

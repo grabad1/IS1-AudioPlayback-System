@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.2" xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
+  <!-- Define Persistence Unit -->
+  <persistence-unit name="my_persistence_unit_1" transaction-type="JTA">
+    <jta-data-source>podsistem1resource</jta-data-source>
+    <class>entities.Korisnik</class>
+    <class>entities.Mesto</class>
+  </persistence-unit>
+  
+  <persistence-unit name="my_persistence_unit_2" transaction-type="JTA">
+    <jta-data-source>podsistem2resource</jta-data-source>
+    <class>entiteti.Audio</class>
+    <class>entiteti.Kategorija</class>
+  </persistence-unit>
+  
+  <persistence-unit name="my_persistence_unit_3" transaction-type="JTA">
+    <jta-data-source>podsistem3resource</jta-data-source>
+    <class>entiteti.Pretplata</class>
+    <class>entiteti.Omiljeniaudio</class>
+    <class>entiteti.Paket</class>
+    <class>entiteti.Slusanje</class>
+    <class>entiteti.Ocena</class>
+  </persistence-unit>
+</persistence>
